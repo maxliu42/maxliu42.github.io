@@ -13,10 +13,10 @@ export default function Home() {
             </header>
 
             <section className="section">
-                <p className="text-center text-sm">
-                    Hi! I&apos;m Max, a Computer Science student at the University of Toronto, previously at Cerebras.
-                </p>
+                <p className="text-center text-sm">cs @ uoft, prev @ cerebras</p>
             </section>
+
+            <p className="text-center text-xs opacity-50">[wip]</p>
         </div>
     );
 }
