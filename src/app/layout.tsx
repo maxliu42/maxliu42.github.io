@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
-import { Geist_Mono } from "next/font/google";
+import { GeistMono } from "geist/font/mono";
 import Link from "next/link";
 import "./globals.css";
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
 
 export const metadata: Metadata = {
   title: "Max Liu - CS @ UofT",
@@ -21,7 +15,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistMono.variable}`}>
+      <body className={GeistMono.variable}>
         <nav className="bg-black px-4">
           <div className="container mx-auto flex justify-center gap-6 text-sm">
             <Link href="/" className="hover:text-[var(--accent)]">Home</Link>
