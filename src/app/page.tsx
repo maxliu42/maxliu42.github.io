@@ -26,7 +26,7 @@ export default function Home() {
                 </p>
                 <p className="text-center text-sm">
                     Sometimes I also{" "}
-                    <Link href="https://maxliu.me/blog" target="_blank" className="text-blue-500">
+                    <Link href="https://liumax.me/blog" target="_blank" className="text-blue-500">
                         blog about
                     </Link>{" "}
                     what I&apos;ve been listening to.
@@ -81,7 +81,7 @@ export default function Home() {
                             mnk-Game <span className="text-xs italic font-normal">React, TypeScript, WebSocket</span>
                         </h2>
                         <div className="text-sm">
-                            <Link href="https://maxliu.me/mnk-game/" target="_blank" className="mx-1">{`[web]`}</Link>
+                            <Link href="https://liumax.me/mnk-game/" target="_blank" className="mx-1">{`[web]`}</Link>
                             <Link
                                 href="https://github.com/maxliu42/mnk-game "
                                 target="_blank"
@@ -150,7 +150,7 @@ export default function Home() {
                         </h2>
                         <div className="text-sm">
                             <Link
-                                href="https://maxliu.me/woodlandscodesnew/"
+                                href="https://liumax.me/woodlandscodesnew/"
                                 target="_blank"
                                 className="mx-1"
                             >{`[web]`}</Link>
@@ -179,7 +179,7 @@ export default function Home() {
                             Bee-ware! <span className="text-xs italic font-normal">React, Phaser 3</span>
                         </h2>
                         <div className="text-sm">
-                            <Link href="https://maxliu.me/bee-ware/" target="_blank" className="mx-1">{`[web]`}</Link>
+                            <Link href="https://liumax.me/bee-ware/" target="_blank" className="mx-1">{`[web]`}</Link>
                             <Link
                                 href="https://github.com/maxliu42/bee-ware"
                                 target="_blank"
